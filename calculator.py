@@ -3,7 +3,7 @@ b = float(input("Second number: "))
 
 print("Sum:",a+b)
 print("Difference:",a-b)
-print("Divide:",a/b)
+print("Product:", a * b)
 
 if b != 0:
   print("Division:",a/b)
